@@ -17,7 +17,7 @@
 ## 6. Categories
 * users can filter article feed by category tag 
 * authors can tag their articles with category 
-## 7. Search Articles 
+## 7. Search 
 * search by article title, subtitle keywords, or author
 ## 8. Production ReadMe
 
