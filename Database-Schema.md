@@ -38,18 +38,18 @@ category_id references category table
 | updated at  | datetime  | not null              |
 
 user_id references users table 
-story_id references articles table
+story_id references stories table
 
 ## Faves
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
-| article_id  | integer   | not null, indexed, foreign key |
+| story_id    | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-article_id references articles table 
+story_id references stories table 
 
 ## Categories
 
