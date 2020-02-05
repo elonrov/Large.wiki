@@ -4,20 +4,20 @@
 * users can use a demo login to try the site 
 * users cannot use certain features while logged out 
 ## 3. Articles 
-* users can publish articles 
-* articles can be filtered by author
-## 4. Comments 
-* users can comment on articles 
-* users cannot comment on articles they authored
-* comments are displayed with body and commenter name
-## 5. Likes 
-* users can like articles 
-* articles display like count
-* feed can be ordered by like count
+* users can publish stories 
+* stories can be filtered by author
+## 4. Responses 
+* users can respond to stories
+* users cannot respond to stories they authored
+* responses are displayed with body and commenter name
+## 5. Fave 
+* users can favorite stories
+* stories display fave count
+* feed can be ordered by fave count
 ## 6. Categories
-* users can filter article feed by category tag 
-* authors can tag their articles with category 
+* users can filter story feed by category tag 
+* authors can tag their stories with category 
 ## 7. Search 
-* search by article title, subtitle keywords, or author
+* search by story title or author name
 ## 8. Production ReadMe
 
