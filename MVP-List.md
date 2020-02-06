@@ -6,6 +6,7 @@
 ## 3. Stories
 * users can publish stories 
 * stories can be filtered by author
+* stories can be tagged and filtered by category
 ## 4. Responses 
 * users can respond to stories
 * users cannot respond to stories they authored
