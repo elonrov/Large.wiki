@@ -3,14 +3,14 @@
 * users can sign up, sign in, log out 
 * users can use a demo login to try the site 
 * users cannot use certain features while logged out 
-## 3. Articles 
+## 3. Stories
 * users can publish stories 
 * stories can be filtered by author
 ## 4. Responses 
 * users can respond to stories
 * users cannot respond to stories they authored
 * responses are displayed with body and commenter name
-## 5. Fave 
+## 5. Faves 
 * users can favorite stories
 * stories display fave count
 * feed can be ordered by fave count
