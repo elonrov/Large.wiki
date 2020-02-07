@@ -1,31 +1,42 @@
 {
   "entities": {
     "users": {
-      "id:": {},
-      "name:": {},
-      "favedStories:": {},
-      "authoredStories:": {}
+      "id:": 2,
+      "name:": "Andre the Giant",
+      "favedStories:": [3, 4],
+      "authoredStories:": [1, 2]
+    {
+      "id:": 4,
+      "name:": "Shaq",
+      "favedStories:": [5, 6],
+      "authoredStories:": []
     },
     "stories": {
-      "id:": {},
-      "author:": {},
-      "title:": {},
-      "body:": {},
-      "category:": {}
+      "id:": 1,
+      "author:": 2,
+      "title:": "The Moon",
+      "body:": "The moon is big",
+      "category:": "Celestial Bodies"
+    {
+      "id:": 1,
+      "author:": 9,
+      "title:": "Elephants",
+      "body:": "Smaller than dinosaurs, but still pretty big.",
+      "category:": "Beasts and other Fauna"
     },
     "responses": {
-      "id:": {},
-      "author_id:": {},
-      "story_id:": {},
-      "body:": {}
+      "id:": 4,
+      "author_id:": 5,
+      "story_id:": 1,
+      "body:": "It's not that big."
     },
     "faves": {
-      "id:": {},
-      "story_id:": {}
+      "id:": 4,
+      "story_id:": 2
     }
   },
   "session": {
-    "current_user_id:": {}
+    "current_user_id:": 2
   },
   "errors": {
     "login:": [],
