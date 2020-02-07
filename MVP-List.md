@@ -7,18 +7,20 @@
 * users can publish stories 
 * stories can be filtered by author
 * stories can be tagged and filtered by category
-## 4. Responses 
+## 4. Follows 
+* users can follow and unfollow other users
+## 5. Responses 
 * users can respond to stories
 * users cannot respond to stories they authored
 * responses are displayed with body and commenter name
-## 5. Faves 
+## 6. Faves 
 * users can favorite stories
 * stories display fave count
 * feed can be ordered by fave count
-## 6. Categories
+## 7. Categories
 * users can filter story feed by category tag 
 * authors can tag their stories with category 
-## 7. Search 
+## 8. Search 
 * search by story title or author name
-## 8. Production ReadMe
+## 9. Production ReadMe
 
