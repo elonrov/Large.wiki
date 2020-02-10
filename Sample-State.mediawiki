@@ -26,17 +26,18 @@
     },
     "responses": {
       "id:": 4,
-      "author_id:": 5,
-      "story_id:": 1,
+      "authorId:": 5,
+      "storyId:": 1,
       "body:": "It's not that big."
     },
     "faves": {
       "id:": 4,
-      "story_id:": 2
+      "storyId:": 2,
+      "userId:": 6
     }
   },
   "session": {
-    "current_user_id:": 2
+    "currentUserId:": 2
   },
   "errors": {
     "login:": [],
