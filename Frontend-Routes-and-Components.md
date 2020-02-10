@@ -1,30 +1,30 @@
 ## # Root
-* App
-* * NavBar
-* * (main component goes here)
-* * Footer
+##  App
+  * NavBar
+  * (main component goes here)
+  * Footer
 
 ## Between the NavBar and Footer: 
 * /
-* * welcome page
+  * welcome page
 * /login
-* * SessionForm 
+  * SessionForm 
 * /signup
-* * SessionForm 
+  * SessionForm 
 * /feed 
-* * StoriesIndex
+  * StoriesIndex
 * /users/:userId
-* * Profile
-* * Authored Stories 
-* * Faved Stories
-* * Feed (StoriesIndex)
+  * Profile
+  * Authored Stories 
+  * Faved Stories
+  * Feed (StoriesIndex)
 * /stories/new
-* * PublishForm
+  * PublishForm
 * /stories/:storyId 
-* * StoryShow
-* * * CommentForm
+  * StoryShow
+  * CommentForm
 * /stories/:storyId/edit
-* * StoryEditForm
+  * StoryEditForm
 * /stories/categoryId 
-* * CategoryIndex 
-* * * a filtered story feed by category
+  * CategoryIndex 
+  * a filtered story feed by category
