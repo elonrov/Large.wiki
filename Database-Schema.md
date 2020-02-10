@@ -10,6 +10,8 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
+index on user_id
+
 ## Stories 
 
 | column name | data type | details               |
@@ -24,6 +26,7 @@
 
 author_id references users table
 category_id references category table
+index on story_id
 
 ## Responses
 
@@ -39,6 +42,7 @@ category_id references category table
 
 user_id references users table 
 story_id references stories table
+index on response_id
 
 ## Faves
 
