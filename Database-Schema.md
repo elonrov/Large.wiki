@@ -10,39 +10,36 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
-index on user_id
 
 ## Stories 
 
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| title       | string    | not null, unique      |
-| body        | text      | not null              |
-| author_id   | integer   | foreign key           |
-| category_id | integer   | foreign key           |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, indexed, primary key |
+| title       | string    | not null, unique               |
+| body        | text      | not null                       |
+| author_id   | integer   | foreign key                    |
+| category_id | integer   | foreign key                    |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
 
 author_id references users table
 category_id references category table
-index on story_id
 
 ## Responses
 
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| user_id     | integer   | not null, foreign_key |
-| story_id    | integer   | not null, foreign_key |
-| title       | string    | not null              |
-| body        | string    |                       |
-| created_at  | datetime  | not null              |
-| updated at  | datetime  | not null              |
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, indexed, primary key |
+| user_id     | integer   | not null, foreign_key          |
+| story_id    | integer   | not null, foreign_key          |
+| title       | string    | not null                       |
+| body        | string    |                                |
+| created_at  | datetime  | not null                       |
+| updated at  | datetime  | not null                       |
 
 user_id references users table 
 story_id references stories table
-index on response_id
 
 ## Faves
 
@@ -50,8 +47,10 @@ index on response_id
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
 | story_id    | integer   | not null, indexed, foreign key |
+| user_id     | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
+
 
 story_id references stories table 
 
